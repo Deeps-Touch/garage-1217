@@ -1,0 +1,673 @@
+{
+ "schemaVersion": 1,
+ "track": "Monza 1998 (Autodromo Nazionale Monza) - prototype inner loop",
+ "modelFile": "models/tracks/monza-1998.glb",
+ "confidence": "approximate-prototype",
+ "method": "Skeleton of the rasterised road1 material mask (4 px/m), traced as a simple closed cycle, resampled every ~25 m. y interpolated from road1 triangles. NOT the full F1 layout: this is the connected inner loop found in the road1 surface (skips the eastern Parabolica/oval side). Prototype driving only.",
+ "closed": true,
+ "coordinateSystem": "glTF world coordinates after loading glb with gltf.scene at identity: right-handed, +Y up. x east, z north in top view. Units: 1 unit ~ 1 metre (road width ~10-12 units; source scene is not truly metric but consistent with lap scale).",
+ "transform": {
+  "applyTo": "gltf.scene",
+  "scale": 1,
+  "rotation": [
+   0,
+   0,
+   0
+  ],
+  "position": [
+   0,
+   0,
+   0
+  ]
+ },
+ "lengthM": 2469.2,
+ "roadWidthM": {
+  "measured_southStraight_indices_0_22_and_90_101": [
+   8.2,
+   8.5
+  ],
+  "measured_westArc_indices_23_35": [
+   8.1,
+   9.0
+  ],
+  "measured_northStraight_indices_40_46": [
+   10.2,
+   10.5
+  ],
+  "measured_eastLinker_indices_66_68": [
+   11.5,
+   11.9
+  ],
+  "measured_chicane_indices_75_84": [
+   7.2,
+   7.5
+  ],
+  "method": "perpendicular distance from each centreline sample to nearest non-road pixel in the union road-surface mask (4 px/m); widths are between adjacent non-road gaps, so multi-lane places where the mask widens beyond 20 m are unreliable (those return >=20 m).",
+  "designNote": "Model is narrow: standard straights ~8.2-10.5 m; the Ascari-like chicane leg is ~7.2-7.5 m between mask edges. A ~2 m wide, 5.2 m long car fits with ~2.6-2.75 m per side in the chicane and ~3-4 m per side on straights, but it is tight; no kerb run-off modelled."
+ },
+ "points": [
+  [
+   -355.22,
+   5.456,
+   -1.375
+  ],
+  [
+   -380.235,
+   4.959,
+   -1.375
+  ],
+  [
+   -405.25,
+   4.479,
+   -1.375
+  ],
+  [
+   -430.265,
+   3.902,
+   -1.375
+  ],
+  [
+   -455.28,
+   3.39,
+   -1.375
+  ],
+  [
+   -480.295,
+   2.807,
+   -1.375
+  ],
+  [
+   -505.251,
+   2.399,
+   -1.125
+  ],
+  [
+   -530.266,
+   1.911,
+   -1.125
+  ],
+  [
+   -554.875,
+   1.722,
+   0.375
+  ],
+  [
+   -578.021,
+   1.969,
+   -1.125
+  ],
+  [
+   -602.977,
+   2.408,
+   -0.875
+  ],
+  [
+   -627.992,
+   2.797,
+   -0.875
+  ],
+  [
+   -653.007,
+   3.152,
+   -0.875
+  ],
+  [
+   -677.982,
+   3.59,
+   -0.625
+  ],
+  [
+   -702.997,
+   4.018,
+   -0.625
+  ],
+  [
+   -727.953,
+   4.436,
+   -0.375
+  ],
+  [
+   -752.968,
+   4.83,
+   -0.375
+  ],
+  [
+   -777.924,
+   5.191,
+   -0.125
+  ],
+  [
+   -802.939,
+   5.462,
+   -0.125
+  ],
+  [
+   -827.895,
+   5.728,
+   0.125
+  ],
+  [
+   -852.91,
+   5.771,
+   0.125
+  ],
+  [
+   -877.884,
+   5.786,
+   0.375
+  ],
+  [
+   -902.781,
+   5.771,
+   0.875
+  ],
+  [
+   -926.019,
+   5.711,
+   8.822
+  ],
+  [
+   -943.236,
+   5.727,
+   26.486
+  ],
+  [
+   -951.562,
+   5.325,
+   49.499
+  ],
+  [
+   -948.964,
+   4.953,
+   73.857
+  ],
+  [
+   -934.841,
+   4.986,
+   93.909
+  ],
+  [
+   -916.524,
+   5.229,
+   110.726
+  ],
+  [
+   -898.313,
+   5.577,
+   127.687
+  ],
+  [
+   -880.101,
+   5.959,
+   144.649
+  ],
+  [
+   -861.889,
+   6.414,
+   161.611
+  ],
+  [
+   -843.782,
+   6.88,
+   178.718
+  ],
+  [
+   -825.675,
+   7.308,
+   195.825
+  ],
+  [
+   -807.463,
+   7.476,
+   212.787
+  ],
+  [
+   -789.355,
+   7.641,
+   229.895
+  ],
+  [
+   -770.751,
+   7.753,
+   246.312
+  ],
+  [
+   -749.476,
+   7.807,
+   259.024
+  ],
+  [
+   -729.273,
+   7.525,
+   272.227
+  ],
+  [
+   -708.166,
+   7.207,
+   281.605
+  ],
+  [
+   -683.911,
+   7.11,
+   285.375
+  ],
+  [
+   -659.073,
+   6.996,
+   286.125
+  ],
+  [
+   -634.058,
+   6.946,
+   286.125
+  ],
+  [
+   -609.043,
+   6.813,
+   286.125
+  ],
+  [
+   -584.028,
+   6.764,
+   286.125
+  ],
+  [
+   -559.013,
+   6.791,
+   286.125
+  ],
+  [
+   -534.057,
+   6.791,
+   285.875
+  ],
+  [
+   -513.746,
+   6.791,
+   273.496
+  ],
+  [
+   -492.612,
+   6.791,
+   262.494
+  ],
+  [
+   -468.635,
+   6.792,
+   267.122
+  ],
+  [
+   -444.802,
+   6.791,
+   272.911
+  ],
+  [
+   -421.011,
+   6.792,
+   278.875
+  ],
+  [
+   -398.282,
+   6.791,
+   274.94
+  ],
+  [
+   -378.612,
+   6.791,
+   261.625
+  ],
+  [
+   -354.036,
+   6.791,
+   263.375
+  ],
+  [
+   -329.419,
+   6.81,
+   265.375
+  ],
+  [
+   -304.899,
+   6.817,
+   267.625
+  ],
+  [
+   -280.364,
+   6.429,
+   267.864
+  ],
+  [
+   -258.125,
+   6.229,
+   262.625
+  ],
+  [
+   -233.309,
+   6.031,
+   263.625
+  ],
+  [
+   -212.336,
+   5.879,
+   273.625
+  ],
+  [
+   -187.439,
+   5.848,
+   274.125
+  ],
+  [
+   -162.505,
+   5.877,
+   274.625
+  ],
+  [
+   -158.728,
+   5.707,
+   258.522
+  ],
+  [
+   -183.261,
+   5.481,
+   256.625
+  ],
+  [
+   -192.875,
+   5.465,
+   241.15
+  ],
+  [
+   -181.189,
+   5.447,
+   223.375
+  ],
+  [
+   -156.233,
+   5.447,
+   223.125
+  ],
+  [
+   -135.125,
+   5.389,
+   230.412
+  ],
+  [
+   -133.125,
+   5.553,
+   255.01
+  ],
+  [
+   -125.997,
+   5.763,
+   266.125
+  ],
+  [
+   -100.982,
+   5.435,
+   266.125
+  ],
+  [
+   -75.967,
+   5.202,
+   266.125
+  ],
+  [
+   -50.952,
+   5.02,
+   266.125
+  ],
+  [
+   -37.375,
+   4.953,
+   255.693
+  ],
+  [
+   -43.125,
+   4.785,
+   231.832
+  ],
+  [
+   -38.13,
+   4.77,
+   207.886
+  ],
+  [
+   -21.94,
+   4.721,
+   189.283
+  ],
+  [
+   -3.408,
+   4.76,
+   172.766
+  ],
+  [
+   15.073,
+   4.794,
+   156.177
+  ],
+  [
+   32.149,
+   4.755,
+   138.327
+  ],
+  [
+   39.625,
+   4.774,
+   115.018
+  ],
+  [
+   39.625,
+   4.754,
+   90.121
+  ],
+  [
+   39.375,
+   4.696,
+   65.165
+  ],
+  [
+   41.083,
+   4.633,
+   40.501
+  ],
+  [
+   50.715,
+   4.495,
+   17.785
+  ],
+  [
+   40.23,
+   4.584,
+   6.625
+  ],
+  [
+   15.256,
+   4.645,
+   6.375
+  ],
+  [
+   -9.7,
+   4.625,
+   6.625
+  ],
+  [
+   -34.42,
+   4.631,
+   5.375
+  ],
+  [
+   -55.497,
+   4.597,
+   0.375
+  ],
+  [
+   -80.453,
+   4.604,
+   0.625
+  ],
+  [
+   -105.427,
+   4.681,
+   0.375
+  ],
+  [
+   -130.402,
+   4.986,
+   0.125
+  ],
+  [
+   -155.417,
+   5.304,
+   0.125
+  ],
+  [
+   -180.373,
+   5.459,
+   -0.125
+  ],
+  [
+   -205.329,
+   5.587,
+   -0.375
+  ],
+  [
+   -230.303,
+   5.628,
+   -0.625
+  ],
+  [
+   -255.278,
+   5.691,
+   -0.875
+  ],
+  [
+   -280.234,
+   5.815,
+   -1.125
+  ],
+  [
+   -305.249,
+   5.893,
+   -1.125
+  ],
+  [
+   -330.205,
+   5.741,
+   -1.375
+  ]
+ ],
+ "startIndex": 0,
+ "start": {
+  "index": 0,
+  "position": [
+   -355.22,
+   5.456,
+   -1.375
+  ],
+  "tangent": [
+   -1.0,
+   -0.02,
+   0.0
+  ],
+  "headingDeg": -90.0,
+  "headingRad": -1.5708,
+  "yawFormula": "If vehicle forward axis is local +Z: object.rotation.y = Math.atan2(tangent.x, tangent.z). If forward is local -Z: object.rotation.y = Math.atan2(-tangent.x, -tangent.z). tangent is normalised [x,0,z]."
+ },
+ "bounds": {
+  "min": [
+   -951.56,
+   1.72,
+   -1.38
+  ],
+  "max": [
+   50.72,
+   7.81,
+   286.12
+  ]
+ },
+ "notes": [
+  "Points are ordered in driving direction and closed; do not repeat the first point at the end.",
+  "Terrain/road height varies roughly y -4..13; use point y as vehicle base height.",
+  "This lap ~2.59 km is an inner connected loop of road1. The full Monza circuit (~5.8 km) including the east loop is not yet traced; a refined full-layout path may replace this file.",
+  "Approximate centreline: can clip kerbs / cut across joined chicanes slightly; not an official racing line."
+ ],
+ "surfaceMaskValidation": {
+  "maskDefinition": "union of road1, road_oval, road3, road2_y1, road2_y2, roadgar, roadgrd1, psroad, roadsfn, road_warning, road_warning2; rasterised at 4 px/m, closed 3.5 m, <=20 m2 islands removed, largest component only",
+  "pointsInsideAsphaltMask": "102/102",
+  "minClearanceHalfWidthM": 3.5,
+  "medianClearanceHalfWidthM": 4.25,
+  "note": "Clearance measured against the union road-surface mask (all 11 road/runoff-related materials). 102/102 points inside. Min half-width 3.5 m, median 4.25 m. Local perpendicular full width: 8.2-8.5 m on south straight, 8.1-9.0 m on west arc, 10.2-10.5 m on north straight, 7.2-7.5 m in the tight chicane section (indices 75-84).",
+  "roadWidthAcrossSamples": {
+   "measured_southStraight_indices_0_22_and_90_101": [
+    8.2,
+    8.5
+   ],
+   "measured_westArc_indices_23_35": [
+    8.1,
+    9.0
+   ],
+   "measured_northStraight_indices_40_46": [
+    10.2,
+    10.5
+   ],
+   "measured_eastLinker_indices_66_68": [
+    11.5,
+    11.9
+   ],
+   "measured_chicane_indices_75_84": [
+    7.2,
+    7.5
+   ],
+   "method": "perpendicular distance from each centreline sample to nearest non-road pixel in the union road-surface mask (4 px/m); widths are between adjacent non-road gaps, so multi-lane places where the mask widens beyond 20 m are unreliable (those return >=20 m).",
+   "designNote": "Model is narrow: standard straights ~8.2-10.5 m; the Ascari-like chicane leg is ~7.2-7.5 m between mask edges. A ~2 m wide, 5.2 m long car fits with ~2.6-2.75 m per side in the chicane and ~3-4 m per side on straights, but it is tight; no kerb run-off modelled."
+  }
+ },
+ "knownIssues": [
+  "Road is narrow: ~8.2-10.5 m typical, only ~7.2-7.5 m through the Ascari-like chicane. A 2 m wide car fits but has limited margin; no collision/kerb run-off mesh.",
+  "Loop is an inner connected road1 circuit (~2.47 km), not the full 5.79 km Monza 1998 Grand Prix layout. East side (Parabolica/oval half) not included.",
+  "Centreline comes from a 4 px/m raster skeleton (~0.25 m pixel), then resampled ~25 m apart; corners are chord approximations.",
+  "Y interpolated from road1 triangle planes, minor variation vs adjacent road materials; no banking model.",
+  "No kerb carving / collision mesh provided; track GLB is visual only.",
+  "Model is low-poly-ish original (151k triangles) with PNG->WebP textures; original Blender-authored material doubleSided flags are preserved (doubleSided=true for all)."
+ ],
+ "model": {
+  "file": "models/tracks/monza-1998.glb",
+  "format": "glTF 2.0 binary",
+  "bytes": 21361600,
+  "triangles": 151552,
+  "vertices": 443710,
+  "primitives": 210,
+  "materials": 210,
+  "textures": 203,
+  "textureFormat": "WebP (EXT_texture_webp, ALL 203 images embedded)",
+  "textureMaxSize": 1024,
+  "extensionsUsed": [
+   "EXT_texture_webp",
+   "KHR_materials_specular"
+  ],
+  "sceneBoundsMin": [
+   -2571.6,
+   -99.1,
+   -2288.0
+  ],
+  "sceneBoundsMax": [
+   2072.5,
+   51.6,
+   2246.1
+  ],
+  "sceneBoundsSize": [
+   4644.2,
+   150.7,
+   4534.1
+  ],
+  "rootNode": "monza1988",
+  "rootRotation": [
+   0.7071068286895752,
+   0,
+   0,
+   0.7071068286895752
+  ],
+  "note": "Camera/light not included. Original root node rotation converts Blender Z-up to glTF Y-up; keep gltf.scene as-is (identity) and do not reapply rotation. Bounds are glTF world-space and include ground, grass, walls, trees, stands, lamp columns."
+ }
+}

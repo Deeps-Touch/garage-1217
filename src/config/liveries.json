@@ -1,0 +1,200 @@
+[
+  {
+    "id": "G",
+    "name": "绯红终章",
+    "code": "V00 R2",
+    "subtitle": "原稿全车延展",
+    "color": "#ba132c",
+    "map": "textures/livery/G.webp",
+    "baseColor": "#ffffff",
+    "metalness": 0.19,
+    "roughness": 0.245
+  },
+  {
+    "id": "V00",
+    "name": "双侧原稿",
+    "code": "V00",
+    "subtitle": "原稿试贴",
+    "color": "#751424",
+    "map": "textures/livery/V00.webp",
+    "baseColor": "#ffffff",
+    "metalness": 0.19,
+    "roughness": 0.245
+  },
+  {
+    "id": "Azur",
+    "name": "群青回响",
+    "code": "04 / 1",
+    "subtitle": "晴蓝与靛青",
+    "color": "#1559e5",
+    "map": "textures/livery/Azur.webp",
+    "baseColor": "#ffffff",
+    "roughness": 0.248,
+    "metalness": 0.218
+  },
+  {
+    "id": "Nocturne",
+    "name": "黑金剧院",
+    "code": "04 / 2",
+    "subtitle": "丝绒与金线",
+    "color": "#302724",
+    "map": "textures/livery/Nocturne.webp",
+    "baseColor": "#ffffff",
+    "roughness": 0.232,
+    "metalness": 0.266
+  },
+  {
+    "id": "Scarlet",
+    "name": "红幕",
+    "code": "04 / 3",
+    "subtitle": "朱红与墨黑",
+    "color": "#ca151e",
+    "map": "textures/livery/Scarlet.webp",
+    "baseColor": "#ffffff",
+    "roughness": 0.226,
+    "metalness": 0.223
+  },
+  {
+    "id": "Alloy",
+    "name": "赤金双色",
+    "code": "04 / 4",
+    "subtitle": "钢铁侠配色参考",
+    "color": "#950819",
+    "map": "textures/livery/Alloy.webp",
+    "baseColor": "#ffffff",
+    "roughness": 0.205,
+    "metalness": 0.39
+  },
+  {
+    "id": "H",
+    "name": "蓝调时刻",
+    "code": "03 A",
+    "subtitle": "暮色与天际线",
+    "color": "#753b69",
+    "map": "textures/livery/H.webp",
+    "baseColor": "#ffffff",
+    "metalness": 0.19,
+    "roughness": 0.245
+  },
+  {
+    "id": "I",
+    "name": "晴日来信",
+    "code": "03 B",
+    "subtitle": "格纹与猫耳",
+    "color": "#a7cce9",
+    "map": "textures/livery/I.webp",
+    "baseColor": "#ffffff",
+    "metalness": 0.19,
+    "roughness": 0.245
+  },
+  {
+    "id": "J",
+    "name": "失忆舞台",
+    "code": "03 C",
+    "subtitle": "红幕与剪影",
+    "color": "#b20119",
+    "map": "textures/livery/J.webp",
+    "baseColor": "#ffffff",
+    "metalness": 0.19,
+    "roughness": 0.245
+  },
+  {
+    "id": "Plus",
+    "name": "绯红序曲",
+    "code": "V00+",
+    "subtitle": "原稿延展",
+    "color": "#bd122e",
+    "map": "textures/livery/Plus.webp",
+    "baseColor": "#ffffff",
+    "metalness": 0.19,
+    "roughness": 0.245
+  },
+  {
+    "id": "A",
+    "name": "休止符",
+    "code": "01 A",
+    "subtitle": "留白与琴键",
+    "color": "#ead4ce",
+    "map": "textures/livery/A.webp",
+    "baseColor": "#ffffff",
+    "metalness": 0.19,
+    "roughness": 0.245
+  },
+  {
+    "id": "B",
+    "name": "开幕前",
+    "code": "01 B",
+    "subtitle": "剧场与金线",
+    "color": "#78273a",
+    "map": "textures/livery/B.webp",
+    "baseColor": "#ffffff",
+    "metalness": 0.19,
+    "roughness": 0.245
+  },
+  {
+    "id": "C",
+    "name": "夜曲",
+    "code": "01 C",
+    "subtitle": "穹顶与月光",
+    "color": "#2e5375",
+    "map": "textures/livery/C.webp",
+    "baseColor": "#ffffff",
+    "metalness": 0.19,
+    "roughness": 0.245
+  },
+  {
+    "id": "D",
+    "name": "水面回声",
+    "code": "02 A",
+    "subtitle": "涟漪与锦鲤",
+    "color": "#0c808c",
+    "map": "textures/livery/D.webp",
+    "baseColor": "#ffffff",
+    "metalness": 0.19,
+    "roughness": 0.245
+  },
+  {
+    "id": "E",
+    "name": "月光变奏",
+    "code": "02 B",
+    "subtitle": "深蓝与香槟金",
+    "color": "#174675",
+    "map": "textures/livery/E.webp",
+    "baseColor": "#ffffff",
+    "metalness": 0.19,
+    "roughness": 0.245
+  },
+  {
+    "id": "F",
+    "name": "朱印",
+    "code": "02 C",
+    "subtitle": "朱砂与象牙白",
+    "color": "#bd2337",
+    "map": "textures/livery/F.webp",
+    "baseColor": "#ffffff",
+    "metalness": 0.19,
+    "roughness": 0.245
+  },
+  {
+    "id": "BASE",
+    "name": "羊脂白",
+    "code": "BASE",
+    "subtitle": "原厂漆色",
+    "color": "#efefec",
+    "map": null,
+    "baseColor": "#efefeb",
+    "metalness": 0.36,
+    "roughness": 0.245
+  },
+  {
+    "id": "Grid",
+    "name": "UV 棋盘",
+    "code": "UV",
+    "subtitle": "方向与接缝",
+    "color": "#8394a8",
+    "map": "textures/livery/Grid.webp",
+    "baseColor": "#ffffff",
+    "metalness": 0.19,
+    "roughness": 0.42
+  }
+]
