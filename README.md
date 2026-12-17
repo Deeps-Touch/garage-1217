@@ -1,4 +1,4 @@
-﻿# GARAGE 1217 · 痛车设计实验室
+# GARAGE 1217 · 痛车设计实验室
 
 面向痛车设计筛选的 3D 网页原型：**角色选择式选车 → 可走动车库 → 现成赛道原型试驾**。和旧的 `car-livery-viewer`（1216 项目）是两个独立项目，旧仓库未改动。
 
@@ -50,3 +50,11 @@
 ## 后续待办
 
 逐车可驾驶（轮组、转向、座舱）、逐车精修涂装 / 多视图投射、更多赛道与手柄/触屏支持；如果本版本体验达标，再考虑将其他 5 车从「展示」升级为可玩。
+
+
+## 发布记录（2026-12-17）
+
+- 站点：https://deeps-touch.github.io/garage-1217/ ；仓库：https://github.com/Deeps-Touch/garage-1217 （独立新仓库，旧 car-livery-viewer 未动）。
+- GitHub Pages（main 分支根目录，legacy build + .nojekyll）状态 built；线上首页返回 200。
+- 已直接对公网 URL 跑完整浏览器冒烟（选车/车库/赛道）：6 辆车、涂装与投影、车库入座、驾驶与自动巡游均加载正常，console error = 0。华境 S / Monza 模型及构建 JS、README 的远端 blob sha 已与本地核对一致。
+- 公开的本地完整构建 146 MB，140 个 blob；没有再另做粗模版。
